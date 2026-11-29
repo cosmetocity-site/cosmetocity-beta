@@ -122,6 +122,45 @@ interface BlogArticleClientProps {
   initialLocale?: Locale;
 }
 
+function renderParagraphWithLinks(text: string): React.ReactNode {
+  const linkPattern = /\[([^\]]+)\]\(((?:\/|https:\/\/cosmetocity\.online)[^)]+)\)/g;
+  const parts: React.ReactNode[] = [];
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = linkPattern.exec(text)) !== null) {
+    if (match.index > lastIndex) {
+      parts.push(text.slice(lastIndex, match.index));
+    }
+    const label = match[1];
+    const rawHref = match[2];
+    const href = rawHref.startsWith("https://cosmetocity.online")
+      ? rawHref.replace("https://cosmetocity.online", "") || "/"
+      : rawHref;
+
+    parts.push(
+      <Link
+        key={`${match.index}-${href}`}
+        href={href}
+        className="text-cosmeto-teal font-semibold underline decoration-cosmeto-green/70 underline-offset-2 hover:text-cosmeto-green transition"
+      >
+        {label}
+      </Link>
+    );
+    lastIndex = match.index + match[0].length;
+  }
+
+  if (lastIndex === 0) {
+    return text;
+  }
+
+  if (lastIndex < text.length) {
+    parts.push(text.slice(lastIndex));
+  }
+
+  return parts;
+}
+
 export default function BlogArticleClient({
   post,
   initialLocale,
@@ -507,7 +546,7 @@ export default function BlogArticleClient({
                       contentLocale,
                       primaryLocale
                     ).map((paragraph, pIdx) => (
-                      <p key={pIdx}>{paragraph}</p>
+                      <p key={pIdx}>{renderParagraphWithLinks(paragraph)}</p>
                     ))}
                   </div>
 

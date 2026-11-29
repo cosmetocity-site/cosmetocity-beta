@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Dental Implants and All-on-4 3D Guided Protocol in Antalya">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3B3C"/>
+      <stop offset="55%" stop-color="#115254"/>
+      <stop offset="100%" stop-color="#16696B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2BAE66"/>
+      <stop offset="100%" stop-color="#4FD18B"/>
+    </linearGradient>
+    <linearGradient id="toothGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E8F3F1"/>
+    </linearGradient>
+    <linearGradient id="titaniumGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9FB8BC"/>
+      <stop offset="50%" stop-color="#E2EFF1"/>
+      <stop offset="100%" stop-color="#7B979C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+
+  <!-- Subtle clinical grid & decorative circles -->
+  <circle cx="1040" cy="110" r="220" fill="#2BAE66" opacity="0.10"/>
+  <circle cx="150" cy="540" r="190" fill="#4FD18B" opacity="0.08"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="126" x2="1200" y2="126"/>
+    <line x1="0" y1="252" x2="1200" y2="252"/>
+    <line x1="0" y1="378" x2="1200" y2="378"/>
+    <line x1="0" y1="504" x2="1200" y2="504"/>
+    <line x1="240" y1="0" x2="240" y2="630"/>
+    <line x1="480" y1="0" x2="480" y2="630"/>
+    <line x1="720" y1="0" x2="720" y2="630"/>
+    <line x1="960" y1="0" x2="960" y2="630"/>
+  </g>
+
+  <!-- Left Content Panel -->
+  <rect x="64" y="64" width="620" height="502" rx="32" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <!-- Pill badge -->
+  <rect x="104" y="108" width="330" height="40" rx="20" fill="url(#accentGrad)"/>
+  <text x="269" y="134" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0B3B3C" letter-spacing="1.2">COSMETOCITY DENTAL STUDIO</text>
+
+  <!-- Headline -->
+  <text x="104" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">Dental Implants</text>
+  <text x="104" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" fill="#7BF0B0">&amp; All-on-4 Antalya</text>
+
+  <text x="104" y="324" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="500" fill="#DCEEEC">Swiss Straumann &amp; Nobel Biocare • 3D CBCT Guided</text>
+
+  <!-- Three clinical metric cards -->
+  <g transform="translate(104, 368)">
+    <rect x="0" y="0" width="170" height="118" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="85" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#7BF0B0">98%+</text>
+    <text x="85" y="76" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Clinical Survival</text>
+    <text x="85" y="96" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">CE &amp; FDA Certified</text>
+
+    <rect x="188" y="0" width="170" height="118" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="273" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#7BF0B0">2 Visits</text>
+    <text x="273" y="76" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">4–5d + 5–6d</text>
+    <text x="273" y="96" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">Immediate Temp Teeth</text>
+
+    <rect x="376" y="0" width="170" height="118" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="461" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#7BF0B0">5★ Lara</text>
+    <text x="461" y="76" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">15 min to AYT</text>
+    <text x="461" y="96" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">Implant Passport</text>
+  </g>
+
+  <text x="104" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#A6D5CF">cosmetocity.online • Antalya Lara / Muratpaşa • Multilingual Medical Desk</text>
+
+  <!-- Right Clinical Implant Diagram -->
+  <g transform="translate(745, 72)">
+    <rect x="0" y="0" width="390" height="486" rx="32" fill="#F7F4EF" stroke="#D8E5E3" stroke-width="2"/>
+    <text x="195" y="46" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0B3B3C" letter-spacing="1">3D TITANIUM IMPLANT ANATOMY</text>
+
+    <!-- Gum / Bone cross-section -->
+    <path d="M 45 258 Q 195 236 345 258 L 345 436 Q 195 452 45 436 Z" fill="#F2D7D5" opacity="0.72"/>
+    <path d="M 45 296 Q 195 280 345 296 L 345 436 Q 195 452 45 436 Z" fill="#E9DFC8" opacity="0.85"/>
+
+    <!-- Zirconia Crown -->
+    <path d="M 138 118 C 138 82, 174 78, 195 92 C 216 78, 252 82, 252 118 C 254 166, 244 218, 224 236 L 166 236 C 146 218, 136 166, 138 118 Z" fill="url(#toothGrad)" stroke="#0B3B3C" stroke-width="3"/>
+    <path d="M 162 114 C 172 104, 184 106, 192 114" fill="none" stroke="#2BAE66" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- Abutment -->
+    <rect x="174" y="236" width="42" height="28" rx="6" fill="#C7D9DC" stroke="#0B3B3C" stroke-width="2.5"/>
+
+    <!-- Titanium Screw Fixture -->
+    <path d="M 168 264 L 222 264 L 214 404 C 213 416, 177 416, 176 404 Z" fill="url(#titaniumGrad)" stroke="#0B3B3C" stroke-width="2.5"/>
+    <!-- Screw Threads -->
+    <g stroke="#0B3B3C" stroke-width="2.5" stroke-linecap="round">
+      <line x1="166" y1="286" x2="224" y2="278"/>
+      <line x1="167" y1="308" x2="223" y2="300"/>
+      <line x1="169" y1="330" x2="221" y2="322"/>
+      <line x1="171" y1="352" x2="219" y2="344"/>
+      <line x1="173" y1="374" x2="217" y2="366"/>
+      <line x1="175" y1="396" x2="215" y2="388"/>
+    </g>
+
+    <!-- Callout Labels -->
+    <line x1="252" y1="146" x2="288" y2="146" stroke="#2BAE66" stroke-width="2"/>
+    <circle cx="252" cy="146" r="4.5" fill="#2BAE66"/>
+    <text x="295" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0B3B3C">Zirconia /</text>
+    <text x="295" y="159" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0B3B3C">E-Max Crown</text>
+
+    <line x1="216" y1="250" x2="288" y2="250" stroke="#0B3B3C" stroke-width="2"/>
+    <circle cx="216" cy="250" r="4.5" fill="#0B3B3C"/>
+    <text x="295" y="254" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0B3B3C">Abutment</text>
+
+    <line x1="220" y1="340" x2="288" y2="340" stroke="#2BAE66" stroke-width="2"/>
+    <circle cx="220" cy="340" r="4.5" fill="#2BAE66"/>
+    <text x="295" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0B3B3C">Grade-4/5</text>
+    <text x="295" y="353" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0B3B3C">Titanium</text>
+
+    <rect x="45" y="446" width="300" height="24" rx="12" fill="#0B3B3C"/>
+    <text x="195" y="462" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7BF0B0">LIFETIME SERIAL IMPLANT PASSPORT</text>
+  </g>
+</svg>
