@@ -122,6 +122,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         languages: indexAlternates,
       },
     },
+    {
+      url: `${BASE_URL}/pricecalculator`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.95,
+    },
     ...blogEntries,
   ];
 }
