@@ -7,10 +7,12 @@ import { rhinoplastyPost } from "./blog/rhinoplasty";
 import { tummyTuckPost } from "./blog/tummyTuck";
 import { dhiVsSapphireFuePost } from "./blog/dhiVsSapphireFue";
 import { dentalImplantsAllOn4Post } from "./blog/dentalImplantsAllOn4";
+import { breastLiftImplantsPost } from "./blog/breastLiftImplants";
 
 export * from "./blog/types";
 
 export const BLOG_POSTS: BlogPost[] = [
+  breastLiftImplantsPost,
   dentalImplantsAllOn4Post,
   dhiVsSapphireFuePost,
   tummyTuckPost,
