@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Ultrasonic Piezo Rhinoplasty Protocol in Antalya at OFM Hospital">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3B3C"/>
+      <stop offset="55%" stop-color="#115254"/>
+      <stop offset="100%" stop-color="#16696B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2BAE66"/>
+      <stop offset="100%" stop-color="#4FD18B"/>
+    </linearGradient>
+    <linearGradient id="cardGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+
+  <!-- Subtle decorative ambient shapes & clinical grid -->
+  <circle cx="1050" cy="115" r="230" fill="#2BAE66" opacity="0.11"/>
+  <circle cx="140" cy="540" r="200" fill="#4FD18B" opacity="0.08"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="126" x2="1200" y2="126"/>
+    <line x1="0" y1="252" x2="1200" y2="252"/>
+    <line x1="0" y1="378" x2="1200" y2="378"/>
+    <line x1="0" y1="504" x2="1200" y2="504"/>
+    <line x1="240" y1="0" x2="240" y2="630"/>
+    <line x1="480" y1="0" x2="480" y2="630"/>
+    <line x1="720" y1="0" x2="720" y2="630"/>
+    <line x1="960" y1="0" x2="960" y2="630"/>
+  </g>
+
+  <!-- Left Content Panel -->
+  <rect x="64" y="64" width="640" height="502" rx="32" fill="url(#cardGlow)" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- Pill badge -->
+  <rect x="104" y="106" width="376" height="40" rx="20" fill="url(#accentGrad)"/>
+  <text x="292" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0B3B3C" letter-spacing="1.2">COSMETOCITY FACIAL SURGERY</text>
+
+  <!-- Headline -->
+  <text x="104" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">Ultrasonic Piezo</text>
+  <text x="104" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800" fill="#7BF0B0">Rhinoplasty in Antalya</text>
+
+  <text x="104" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" fill="#DCEEEC">Natural Harmony • Preservation Technique • OFM Hospital</text>
+
+  <!-- Three clinical metric cards -->
+  <g transform="translate(104, 364)">
+    <rect x="0" y="0" width="176" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="88" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#7BF0B0">-60% Bruising</text>
+    <text x="88" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Piezo Precision</text>
+    <text x="88" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">Zero Hammer &amp; Chisel</text>
+
+    <rect x="192" y="0" width="176" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="280" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#7BF0B0">7 Nights</text>
+    <text x="280" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Antalya Stay</text>
+    <text x="280" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">Splint Removal Included</text>
+
+    <rect x="384" y="0" width="176" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="472" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#7BF0B0">5★ Lara</text>
+    <text x="472" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Coastal Recovery</text>
+    <text x="472" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">15 Min to AYT Airport</text>
+  </g>
+
+  <!-- Right Clinical Protocol Card -->
+  <rect x="744" y="88" width="392" height="454" rx="32" fill="#092E2F" stroke="#4FD18B" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Ultrasonic Wave & Medical Shield Icon -->
+  <g transform="translate(888, 128)">
+    <circle cx="52" cy="52" r="52" fill="#2BAE66" fill-opacity="0.16" stroke="#7BF0B0" stroke-width="2"/>
+    <path d="M52 22 L76 32 V52 C76 68 65 80 52 86 C39 80 28 68 28 52 V32 Z" fill="none" stroke="#7BF0B0" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M38 54 Q45 42 52 54 T66 54" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <text x="940" y="268" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">Natural Profile Protocol</text>
+  <text x="940" y="294" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" fill="#9EDAC0">EBOPRAS Board-Certified Surgeons</text>
+
+  <!-- Checklist items -->
+  <g transform="translate(780, 326)" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#E8F6F3">
+    <circle cx="10" cy="10" r="6" fill="#4FD18B"/>
+    <text x="28" y="15">Selective Ultrasonic Bone Sculpting</text>
+
+    <circle cx="10" cy="52" r="6" fill="#4FD18B"/>
+    <text x="28" y="57">Functional Breathing &amp; Septoplasty</text>
+
+    <circle cx="10" cy="94" r="6" fill="#4FD18B"/>
+    <text x="28" y="99">Soft Silicone Airways (No Gauze)</text>
+
+    <circle cx="10" cy="136" r="6" fill="#4FD18B"/>
+    <text x="28" y="141">24/7 Multilingual Care in Lara</text>
+  </g>
+
+  <text x="940" y="516" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7BF0B0" letter-spacing="1.4">COSMETOCITY.ONLINE • ANTALYA</text>
+</svg>
