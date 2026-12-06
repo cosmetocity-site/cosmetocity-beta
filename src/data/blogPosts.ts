@@ -1,4 +1,4 @@
-﻿import { Locale } from "./content";
+import { Locale } from "./content";
 import { ALL_BLOG_LOCALES, BlogPost } from "./blog/types";
 import { breastAugmentationPost } from "./blog/breastAugmentation";
 import { hairTransplantPost } from "./blog/hairTransplant";
@@ -9,10 +9,12 @@ import { dhiVsSapphireFuePost } from "./blog/dhiVsSapphireFue";
 import { dentalImplantsAllOn4Post } from "./blog/dentalImplantsAllOn4";
 import { breastLiftImplantsPost } from "./blog/breastLiftImplants";
 import { ultrasonicPiezoRhinoplastyPost } from "./blog/ultrasonicPiezoRhinoplasty";
+import { mommyMakeoverPost } from "./blog/mommyMakeover";
 
 export * from "./blog/types";
 
 export const BLOG_POSTS: BlogPost[] = [
+  mommyMakeoverPost,
   ultrasonicPiezoRhinoplastyPost,
   breastLiftImplantsPost,
   dentalImplantsAllOn4Post,
