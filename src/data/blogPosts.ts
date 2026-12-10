@@ -10,10 +10,12 @@ import { dentalImplantsAllOn4Post } from "./blog/dentalImplantsAllOn4";
 import { breastLiftImplantsPost } from "./blog/breastLiftImplants";
 import { ultrasonicPiezoRhinoplastyPost } from "./blog/ultrasonicPiezoRhinoplasty";
 import { mommyMakeoverPost } from "./blog/mommyMakeover";
+import { hairGraftsWeakDonorPost } from "./blog/hairGraftsWeakDonor";
 
 export * from "./blog/types";
 
 export const BLOG_POSTS: BlogPost[] = [
+  hairGraftsWeakDonorPost,
   mommyMakeoverPost,
   ultrasonicPiezoRhinoplastyPost,
   breastLiftImplantsPost,
