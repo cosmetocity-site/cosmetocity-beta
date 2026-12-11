@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Multilayer Zirconia Crowns vs Swiss Ivoclar E-Max Veneers Clinical Guide in Antalya">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3B3C"/>
+      <stop offset="55%" stop-color="#115254"/>
+      <stop offset="100%" stop-color="#16696B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2BAE66"/>
+      <stop offset="100%" stop-color="#4FD18B"/>
+    </linearGradient>
+    <linearGradient id="ceramicGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F2F8F7"/>
+      <stop offset="100%" stop-color="#DCECE8"/>
+    </linearGradient>
+    <linearGradient id="emaxShellGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#B9F2D4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+
+  <!-- Subtle clinical grid & ambient accents -->
+  <circle cx="1050" cy="100" r="220" fill="#2BAE66" opacity="0.11"/>
+  <circle cx="140" cy="545" r="195" fill="#4FD18B" opacity="0.08"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="126" x2="1200" y2="126"/>
+    <line x1="0" y1="252" x2="1200" y2="252"/>
+    <line x1="0" y1="378" x2="1200" y2="378"/>
+    <line x1="0" y1="504" x2="1200" y2="504"/>
+    <line x1="240" y1="0" x2="240" y2="630"/>
+    <line x1="480" y1="0" x2="480" y2="630"/>
+    <line x1="720" y1="0" x2="720" y2="630"/>
+    <line x1="960" y1="0" x2="960" y2="630"/>
+  </g>
+
+  <!-- Left Content Panel -->
+  <rect x="64" y="64" width="630" height="502" rx="32" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <!-- Pill badge -->
+  <rect x="104" y="106" width="380" height="40" rx="20" fill="url(#accentGrad)"/>
+  <text x="294" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0B3B3C" letter-spacing="1.2">COSMETOCITY ANTALYA DENTAL STUDIO</text>
+
+  <!-- Headline -->
+  <text x="104" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">Zirconia Crowns</text>
+  <text x="104" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800" fill="#7BF0B0">vs. Swiss E-Max Veneers</text>
+
+  <text x="104" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" fill="#DCEEEC">16 / 20 / 24 Teeth • Natural BL2/BL3 Shades • 5-Day Lara Stay</text>
+
+  <!-- Three clinical metric cards -->
+  <g transform="translate(104, 364)">
+    <rect x="0" y="0" width="174" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="87" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#7BF0B0">0.3 mm</text>
+    <text x="87" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Swiss E-Max</text>
+    <text x="87" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">90%+ Enamel Kept</text>
+
+    <rect x="190" y="0" width="174" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="277" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#7BF0B0">1,200 MPa</text>
+    <text x="277" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Multi Zirconia</text>
+    <text x="277" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">Bruxism &amp; Bridges</text>
+
+    <rect x="380" y="0" width="174" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="467" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#7BF0B0">5 Days</text>
+    <text x="467" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">3 Clinic Visits</text>
+    <text x="467" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">5★ Lara Recovery</text>
+  </g>
+
+  <text x="104" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#A6D5CF">cosmetocity.online • 3D Digital Smile Design • Ivoclar &amp; Prettau® Passport</text>
+
+  <!-- Right Clinical Comparison Diagram Card -->
+  <g transform="translate(730, 72)">
+    <rect x="0" y="0" width="406" height="486" rx="32" fill="#F7F4EF" stroke="#D8E5E3" stroke-width="2"/>
+    <text x="203" y="44" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0B3B3C" letter-spacing="1">3D CERAMIC COMPARISON</text>
+
+    <!-- Left Tooth: E-Max Veneer (Front Shell) -->
+    <g transform="translate(36, 78)">
+      <rect x="0" y="0" width="154" height="252" rx="22" fill="#FFFFFF" stroke="#D8E5E3" stroke-width="1.5"/>
+      <text x="77" y="28" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#0B3B3C">E-MAX VENEER</text>
+      <!-- Tooth Body -->
+      <path d="M 46 66 C 46 48, 108 48, 108 66 C 110 100, 102 132, 96 154 L 88 184 L 77 154 L 66 184 L 58 154 C 52 132, 44 100, 46 66 Z" fill="#F4EDE2" stroke="#0B3B3C" stroke-width="2.2"/>
+      <!-- Front Veneer Shell Highlight -->
+      <path d="M 43 65 C 43 52, 72 48, 77 50 L 77 132 C 62 132, 43 116, 43 65 Z" fill="url(#emaxShellGrad)" stroke="#2BAE66" stroke-width="2.5"/>
+      <text x="77" y="210" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#2BAE66">0.3–0.5 mm Shell</text>
+      <text x="77" y="229" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3B5556">Front Enamel Only</text>
+    </g>
+
+    <!-- Right Tooth: Multilayer Zirconia Crown (360° Full Cap) -->
+    <g transform="translate(216, 78)">
+      <rect x="0" y="0" width="154" height="252" rx="22" fill="#FFFFFF" stroke="#D8E5E3" stroke-width="1.5"/>
+      <text x="77" y="28" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#0B3B3C">ZIRCONIA CROWN</text>
+      <!-- Inner Root -->
+      <path d="M 58 134 L 96 134 L 88 184 L 77 154 L 66 184 Z" fill="#E9DFC8" stroke="#0B3B3C" stroke-width="2.2"/>
+      <!-- Full 360 Crown Cap -->
+      <path d="M 44 64 C 44 46, 110 46, 110 64 C 112 96, 106 132, 98 138 L 56 138 C 48 132, 42 96, 44 64 Z" fill="url(#ceramicGrad)" stroke="#0B3B3C" stroke-width="2.8"/>
+      <path d="M 58 66 Q 77 56 96 66" fill="none" stroke="#2BAE66" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="77" y="210" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0B3B3C">360° Full Strength</text>
+      <text x="77" y="229" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3B5556">1,200 MPa • Molars/Dark</text>
+    </g>
+
+    <!-- Hybrid Recommendation Summary Box -->
+    <rect x="36" y="348" width="334" height="82" rx="18" fill="#E6F4EE" stroke="#2BAE66" stroke-width="1.5"/>
+    <text x="203" y="378" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0B3B3C">Ethical Hybrid Smile Option</text>
+    <text x="203" y="401" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1F5947">E-Max on Healthy Front + Zirconia on Molars</text>
+
+    <rect x="36" y="444" width="334" height="26" rx="13" fill="#0B3B3C"/>
+    <text x="203" y="461" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7BF0B0">SAVE 65–75% • 5-YEAR WRITTEN WARRANTY</text>
+  </g>
+</svg>
