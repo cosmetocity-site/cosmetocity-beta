@@ -12,10 +12,12 @@ import { ultrasonicPiezoRhinoplastyPost } from "./blog/ultrasonicPiezoRhinoplast
 import { mommyMakeoverPost } from "./blog/mommyMakeover";
 import { hairGraftsWeakDonorPost } from "./blog/hairGraftsWeakDonor";
 import { zirconiaCrownsVsEmaxVeneersPost } from "./blog/zirconiaCrownsVsEmaxVeneers";
+import { vaserLipoVsTummyTuckPost } from "./blog/vaserLipoVsTummyTuck";
 
 export * from "./blog/types";
 
 export const BLOG_POSTS: BlogPost[] = [
+  vaserLipoVsTummyTuckPost,
   zirconiaCrownsVsEmaxVeneersPost,
   hairGraftsWeakDonorPost,
   mommyMakeoverPost,

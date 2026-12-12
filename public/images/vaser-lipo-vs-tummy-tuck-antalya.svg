@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="VASER 360 Liposuction vs Tummy Tuck Clinical Guide in Antalya at OFM Hospital">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3B3C"/>
+      <stop offset="55%" stop-color="#115254"/>
+      <stop offset="100%" stop-color="#16696B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2BAE66"/>
+      <stop offset="100%" stop-color="#4FD18B"/>
+    </linearGradient>
+    <linearGradient id="cardGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+
+  <!-- Subtle clinical grid & ambient accents -->
+  <circle cx="1055" cy="105" r="230" fill="#2BAE66" opacity="0.11"/>
+  <circle cx="135" cy="545" r="200" fill="#4FD18B" opacity="0.08"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="126" x2="1200" y2="126"/>
+    <line x1="0" y1="252" x2="1200" y2="252"/>
+    <line x1="0" y1="378" x2="1200" y2="378"/>
+    <line x1="0" y1="504" x2="1200" y2="504"/>
+    <line x1="240" y1="0" x2="240" y2="630"/>
+    <line x1="480" y1="0" x2="480" y2="630"/>
+    <line x1="720" y1="0" x2="720" y2="630"/>
+    <line x1="960" y1="0" x2="960" y2="630"/>
+  </g>
+
+  <!-- Left Content Panel -->
+  <rect x="64" y="64" width="638" height="502" rx="32" fill="url(#cardGlow)" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- Pill badge -->
+  <rect x="104" y="106" width="388" height="40" rx="20" fill="url(#accentGrad)"/>
+  <text x="298" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0B3B3C" letter-spacing="1.2">COSMETOCITY BODY CONTOURING • ANTALYA</text>
+
+  <!-- Headline -->
+  <text x="104" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="41" font-weight="800" fill="#FFFFFF">VASER 360° Liposuction</text>
+  <text x="104" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="39" font-weight="800" fill="#7BF0B0">vs. Tummy Tuck Guide</text>
+
+  <text x="104" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#DCEEEC">Stubborn Belly Fat • Loose Skin • Muscle Repair • OFM Hospital</text>
+
+  <!-- Three clinical metric cards -->
+  <g transform="translate(104, 364)">
+    <rect x="0" y="0" width="176" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="88" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#7BF0B0">360° VASER</text>
+    <text x="88" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Firm Skin Only</text>
+    <text x="88" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">5–7 Day Trip • No Excision</text>
+
+    <rect x="192" y="0" width="176" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="280" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#7BF0B0">Tummy Tuck</text>
+    <text x="280" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Loose Skin &amp; Core</text>
+    <text x="280" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">Diastasis Repair • TAP Block</text>
+
+    <rect x="384" y="0" width="176" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="472" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#7BF0B0">Hybrid Plan</text>
+    <text x="472" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Lipoabdominoplasty</text>
+    <text x="472" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">5★ Lara Recovery</text>
+  </g>
+
+  <text x="104" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#A6D5CF">cosmetocity.online • EBOPRAS Surgeons • Lymphatic Drainage Care</text>
+
+  <!-- Right Clinical Decision Card -->
+  <rect x="738" y="80" width="398" height="470" rx="32" fill="#F7F4EF" stroke="#D8E5E3" stroke-width="2"/>
+  <text x="937" y="124" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0B3B3C" letter-spacing="1">SURGICAL DECISION MATRIX</text>
+
+  <!-- Option 1 Box: VASER 360 -->
+  <rect x="768" y="148" width="338" height="120" rx="20" fill="#FFFFFF" stroke="#2BAE66" stroke-width="2"/>
+  <circle cx="802" cy="184" r="14" fill="#E6F4EE"/>
+  <path d="M796 184 L801 189 L810 179" fill="none" stroke="#2BAE66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="828" y="189" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#0B3B3C">VASER 360° Liposuction</text>
+  <text x="790" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#3B5556">• Good skin elasticity (snaps back)</text>
+  <text x="790" y="241" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#3B5556">• Stubborn waist, flanks &amp; back fat</text>
+
+  <!-- Option 2 Box: Tummy Tuck -->
+  <rect x="768" y="284" width="338" height="120" rx="20" fill="#FFFFFF" stroke="#0B3B3C" stroke-width="2"/>
+  <circle cx="802" cy="320" r="14" fill="#E6F4EE"/>
+  <path d="M796 320 L801 325 L810 315" fill="none" stroke="#0B3B3C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="828" y="325" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#0B3B3C">Tummy Tuck (Abdominoplasty)</text>
+  <text x="790" y="354" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#3B5556">• Loose lower belly skin / overhang</text>
+  <text x="790" y="377" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#3B5556">• Separated muscles (diastasis recti)</text>
+
+  <!-- Hybrid Callout -->
+  <rect x="768" y="420" width="338" height="68" rx="18" fill="#E6F4EE" stroke="#2BAE66" stroke-width="1.5"/>
+  <text x="937" y="448" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0B3B3C">Combined Lipoabdominoplasty</text>
+  <text x="937" y="470" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1F5947">360° Flank Sculpting + Flat Muscle Core</text>
+
+  <rect x="768" y="502" width="338" height="28" rx="14" fill="#0B3B3C"/>
+  <text x="937" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7BF0B0">SAVE 55–65% • OFM HOSPITAL + 5★ LARA</text>
+</svg>
