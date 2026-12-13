@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Revision Rhinoplasty and Rib Cartilage Reconstruction Guide in Antalya at OFM Hospital">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3B3C"/>
+      <stop offset="55%" stop-color="#115254"/>
+      <stop offset="100%" stop-color="#16696B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2BAE66"/>
+      <stop offset="100%" stop-color="#4FD18B"/>
+    </linearGradient>
+    <linearGradient id="cardGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+
+  <!-- Subtle clinical grid & ambient accents -->
+  <circle cx="1055" cy="105" r="230" fill="#2BAE66" opacity="0.11"/>
+  <circle cx="135" cy="545" r="200" fill="#4FD18B" opacity="0.08"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="126" x2="1200" y2="126"/>
+    <line x1="0" y1="252" x2="1200" y2="252"/>
+    <line x1="0" y1="378" x2="1200" y2="378"/>
+    <line x1="0" y1="504" x2="1200" y2="504"/>
+    <line x1="240" y1="0" x2="240" y2="630"/>
+    <line x1="480" y1="0" x2="480" y2="630"/>
+    <line x1="720" y1="0" x2="720" y2="630"/>
+    <line x1="960" y1="0" x2="960" y2="630"/>
+  </g>
+
+  <!-- Left Content Panel -->
+  <rect x="64" y="64" width="638" height="502" rx="32" fill="url(#cardGlow)" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- Pill badge -->
+  <rect x="104" y="106" width="408" height="40" rx="20" fill="url(#accentGrad)"/>
+  <text x="308" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0B3B3C" letter-spacing="1.1">COSMETOCITY STRUCTURAL RHINOPLASTY • ANTALYA</text>
+
+  <!-- Headline -->
+  <text x="104" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">Revision Rhinoplasty</text>
+  <text x="104" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="#7BF0B0">Rib Cartilage &amp; Piezo Guide</text>
+
+  <text x="104" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#DCEEEC">12-Month Wait • Airway Repair • Structural Support • OFM Hospital</text>
+
+  <!-- Three clinical metric cards -->
+  <g transform="translate(104, 364)">
+    <rect x="0" y="0" width="176" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="88" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#7BF0B0">9–12 Mos</text>
+    <text x="88" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Ideal Wait Window</text>
+    <text x="88" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">Scar Softening First</text>
+
+    <rect x="192" y="0" width="176" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="280" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#7BF0B0">100% Own</text>
+    <text x="280" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Rib / Ear Cartilage</text>
+    <text x="280" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">Zero Synthetic Implants</text>
+
+    <rect x="384" y="0" width="176" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="472" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#7BF0B0">7–8 Nights</text>
+    <text x="472" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Antalya Lara Stay</text>
+    <text x="472" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">Splint Removal Included</text>
+  </g>
+
+  <text x="104" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#A6D5CF">cosmetocity.online • EBOPRAS Surgeons • Ultrasonic Piezo + Functional Airway</text>
+
+  <!-- Right Clinical Protocol Card -->
+  <rect x="738" y="80" width="398" height="470" rx="32" fill="#F7F4EF" stroke="#D8E5E3" stroke-width="2"/>
+  <text x="937" y="124" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0B3B3C" letter-spacing="1">SECONDARY REPAIR MATRIX</text>
+
+  <!-- Option 1 Box: Minor / Tip & Bridge -->
+  <rect x="768" y="148" width="338" height="120" rx="20" fill="#FFFFFF" stroke="#2BAE66" stroke-width="2"/>
+  <circle cx="802" cy="184" r="14" fill="#E6F4EE"/>
+  <path d="M796 184 L801 189 L810 179" fill="none" stroke="#2BAE66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="828" y="189" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#0B3B3C">Ear / Septal Graft Revision</text>
+  <text x="790" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#3B5556">• Mild tip asymmetry or dorsal irregularity</text>
+  <text x="790" y="241" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#3B5556">• Piezo bone smoothing without rib harvest</text>
+
+  <!-- Option 2 Box: Structural Rib Cartilage -->
+  <rect x="768" y="284" width="338" height="120" rx="20" fill="#FFFFFF" stroke="#0B3B3C" stroke-width="2"/>
+  <circle cx="802" cy="320" r="14" fill="#E6F4EE"/>
+  <path d="M796 320 L801 325 L810 315" fill="none" stroke="#0B3B3C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="828" y="325" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#0B3B3C">Autologous Rib Reconstruction</text>
+  <text x="790" y="354" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#3B5556">• Over-resected bridge, pinched tip or collapse</text>
+  <text x="790" y="377" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#3B5556">• Rebuilds septal frame &amp; nasal valve airflow</text>
+
+  <!-- Silicone Airways Callout -->
+  <rect x="768" y="420" width="338" height="68" rx="18" fill="#E6F4EE" stroke="#2BAE66" stroke-width="1.5"/>
+  <text x="937" y="448" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0B3B3C">Soft Silicone Airways (Zero Gauze)</text>
+  <text x="937" y="470" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1F5947">Breathe Immediately • Painless Splint Removal</text>
+
+  <rect x="768" y="502" width="338" height="28" rx="14" fill="#0B3B3C"/>
+  <text x="937" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7BF0B0">SAVE 55–65% • OFM HOSPITAL + 5★ LARA</text>
+</svg>
