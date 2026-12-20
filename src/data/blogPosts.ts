@@ -14,10 +14,12 @@ import { hairGraftsWeakDonorPost } from "./blog/hairGraftsWeakDonor";
 import { zirconiaCrownsVsEmaxVeneersPost } from "./blog/zirconiaCrownsVsEmaxVeneers";
 import { vaserLipoVsTummyTuckPost } from "./blog/vaserLipoVsTummyTuck";
 import { revisionRhinoplastyPost } from "./blog/revisionRhinoplasty";
+import { unshavenHairTransplantPost } from "./blog/unshavenHairTransplant";
 
 export * from "./blog/types";
 
 export const BLOG_POSTS: BlogPost[] = [
+  unshavenHairTransplantPost,
   revisionRhinoplastyPost,
   vaserLipoVsTummyTuckPost,
   zirconiaCrownsVsEmaxVeneersPost,
