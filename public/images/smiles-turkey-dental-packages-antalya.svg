@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Smiles Turkey Antalya Dental Packages coordinated by CosmetoCity: Straumann Implants, Swiss E-Max Veneers and 5-Star Lara Recovery">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3B3C"/>
+      <stop offset="55%" stop-color="#115254"/>
+      <stop offset="100%" stop-color="#16696B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2BAE66"/>
+      <stop offset="100%" stop-color="#4FD18B"/>
+    </linearGradient>
+    <linearGradient id="smileGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F1F8F6"/>
+      <stop offset="100%" stop-color="#D4EDE4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+
+  <!-- Ambient glow & subtle clinical grid -->
+  <circle cx="1060" cy="95" r="230" fill="#2BAE66" opacity="0.12"/>
+  <circle cx="130" cy="560" r="200" fill="#4FD18B" opacity="0.09"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1">
+    <line x1="0" y1="126" x2="1200" y2="126"/>
+    <line x1="0" y1="252" x2="1200" y2="252"/>
+    <line x1="0" y1="378" x2="1200" y2="378"/>
+    <line x1="0" y1="504" x2="1200" y2="504"/>
+    <line x1="240" y1="0" x2="240" y2="630"/>
+    <line x1="480" y1="0" x2="480" y2="630"/>
+    <line x1="720" y1="0" x2="720" y2="630"/>
+    <line x1="960" y1="0" x2="960" y2="630"/>
+  </g>
+
+  <!-- Left Content Panel -->
+  <rect x="64" y="64" width="632" height="502" rx="32" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <!-- Partner Pill Badge -->
+  <rect x="104" y="106" width="440" height="40" rx="20" fill="url(#accentGrad)"/>
+  <text x="324" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0B3B3C" letter-spacing="1.1">COSMETOCITY × SMILES TURKEY • ANTALYA</text>
+
+  <!-- Headline -->
+  <text x="104" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">Smiles Turkey</text>
+  <text x="104" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800" fill="#7BF0B0">Dental Packages Guide</text>
+
+  <text x="104" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#DCEEEC">Straumann® Implants • Swiss E-Max • Zirconia • 5★ Lara Stay</text>
+
+  <!-- Three Package Metric Cards -->
+  <g transform="translate(104, 364)">
+    <rect x="0" y="0" width="174" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="87" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#7BF0B0">7 Lang</text>
+    <text x="87" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">VIP Concierge</text>
+    <text x="87" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">EN DE RU ES AR FR IT</text>
+
+    <rect x="190" y="0" width="174" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="277" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#7BF0B0">Up to 70%</text>
+    <text x="277" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Cost Savings</text>
+    <text x="277" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">vs. UK, EU, US &amp; AU</text>
+
+    <rect x="380" y="0" width="174" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="467" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#7BF0B0">5–6 Days</text>
+    <text x="467" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Smile Makeover</text>
+    <text x="467" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">15 min from AYT</text>
+  </g>
+
+  <text x="104" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#A6D5CF">cosmetocity.online • 3D Digital Smile Design • Serial-Numbered Passport</text>
+
+  <!-- Right Partner Benefits Card -->
+  <g transform="translate(730, 72)">
+    <rect x="0" y="0" width="406" height="486" rx="32" fill="#F7F4EF" stroke="#D8E5E3" stroke-width="2"/>
+    <text x="203" y="44" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0B3B3C" letter-spacing="1">ALL-INCLUSIVE COORDINATION</text>
+
+    <!-- Stylized Dental Arch / Smile Shield Illustration -->
+    <g transform="translate(53, 66)">
+      <rect x="0" y="0" width="300" height="148" rx="22" fill="#0B3B3C"/>
+      <!-- Arch curve -->
+      <path d="M 48 64 Q 150 112 252 64" fill="none" stroke="#4FD18B" stroke-width="4" stroke-linecap="round"/>
+      <!-- Upper ceramic smile tiles -->
+      <rect x="64" y="44" width="24" height="32" rx="8" fill="url(#smileGrad)" stroke="#0B3B3C" stroke-width="1.5"/>
+      <rect x="92" y="40" width="26" height="38" rx="8" fill="url(#smileGrad)" stroke="#0B3B3C" stroke-width="1.5"/>
+      <rect x="122" y="38" width="27" height="42" rx="8" fill="url(#smileGrad)" stroke="#0B3B3C" stroke-width="1.5"/>
+      <rect x="152" y="38" width="27" height="42" rx="8" fill="url(#smileGrad)" stroke="#0B3B3C" stroke-width="1.5"/>
+      <rect x="183" y="40" width="26" height="38" rx="8" fill="url(#smileGrad)" stroke="#0B3B3C" stroke-width="1.5"/>
+      <rect x="213" y="44" width="24" height="32" rx="8" fill="url(#smileGrad)" stroke="#0B3B3C" stroke-width="1.5"/>
+      <text x="150" y="114" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">3D DIGITAL SMILE DESIGN</text>
+      <text x="150" y="133" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#7BF0B0">Natural Shades • CBCT Precision</text>
+    </g>
+
+    <!-- Checklist Items -->
+    <g transform="translate(36, 238)">
+      <rect x="0" y="0" width="334" height="42" rx="12" fill="#FFFFFF" stroke="#D8E5E3" stroke-width="1.2"/>
+      <circle cx="24" cy="21" r="9" fill="#2BAE66"/>
+      <path d="M 20 21 L 23 24 L 29 18" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="44" y="26" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0B3B3C">Free Pre-Travel X-Ray &amp; Photo Review</text>
+
+      <rect x="0" y="52" width="334" height="42" rx="12" fill="#FFFFFF" stroke="#D8E5E3" stroke-width="1.2"/>
+      <circle cx="24" cy="73" r="9" fill="#2BAE66"/>
+      <path d="M 20 73 L 23 76 L 29 70" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="44" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0B3B3C">5★ Lara Hotel &amp; VIP Airport Transfers</text>
+
+      <rect x="0" y="104" width="334" height="42" rx="12" fill="#FFFFFF" stroke="#D8E5E3" stroke-width="1.2"/>
+      <circle cx="24" cy="125" r="9" fill="#2BAE66"/>
+      <path d="M 20 125 L 23 128 L 29 122" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="44" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0B3B3C">Original Straumann® &amp; Ivoclar E-Max</text>
+
+      <rect x="0" y="156" width="334" height="42" rx="12" fill="#FFFFFF" stroke="#D8E5E3" stroke-width="1.2"/>
+      <circle cx="24" cy="177" r="9" fill="#2BAE66"/>
+      <path d="M 20 177 L 23 180 L 29 174" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="44" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0B3B3C">Fixed Quote • Zero Hidden Fees</text>
+    </g>
+
+    <rect x="36" y="446" width="334" height="24" rx="12" fill="#0B3B3C"/>
+    <text x="203" y="462" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7BF0B0">WRITTEN WARRANTY • INTERNATIONAL PASSPORT</text>
+  </g>
+</svg>
