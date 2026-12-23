@@ -17,10 +17,12 @@ import { revisionRhinoplastyPost } from "./blog/revisionRhinoplasty";
 import { unshavenHairTransplantPost } from "./blog/unshavenHairTransplant";
 import { smilesTurkeyDentalPackagesPost } from "./blog/smilesTurkeyDentalPackages";
 import { deepPlaneFaceliftNeckLiftPost } from "./blog/deepPlaneFaceliftNeckLift";
+import { breastReductionPost } from "./blog/breastReduction";
 
 export * from "./blog/types";
 
 export const BLOG_POSTS: BlogPost[] = [
+  breastReductionPost,
   deepPlaneFaceliftNeckLiftPost,
   smilesTurkeyDentalPackagesPost,
   unshavenHairTransplantPost,
