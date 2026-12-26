@@ -20,10 +20,12 @@ import { deepPlaneFaceliftNeckLiftPost } from "./blog/deepPlaneFaceliftNeckLift"
 import { breastReductionPost } from "./blog/breastReduction";
 import { bodyLift360Post } from "./blog/bodyLift360";
 import { allOn6VsAllOn4Post } from "./blog/allOn6VsAllOn4";
+import { blepharoplastyEyelidSurgeryPost } from "./blog/blepharoplastyEyelidSurgery";
 
 export * from "./blog/types";
 
 export const BLOG_POSTS: BlogPost[] = [
+  blepharoplastyEyelidSurgeryPost,
   allOn6VsAllOn4Post,
   bodyLift360Post,
   breastReductionPost,
