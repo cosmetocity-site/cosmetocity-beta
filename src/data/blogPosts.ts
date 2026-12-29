@@ -23,10 +23,12 @@ import { allOn6VsAllOn4Post } from "./blog/allOn6VsAllOn4";
 import { blepharoplastyEyelidSurgeryPost } from "./blog/blepharoplastyEyelidSurgery";
 import { beardTransplantPost } from "./blog/beardTransplant";
 import { drHasanYilmazRhinoplastyFaceliftPost } from "./blog/drHasanYilmazRhinoplastyFacelift";
+import { miniVsFullTummyTuckPost } from "./blog/miniVsFullTummyTuck";
 
 export * from "./blog/types";
 
 export const BLOG_POSTS: BlogPost[] = [
+  miniVsFullTummyTuckPost,
   drHasanYilmazRhinoplastyFaceliftPost,
   beardTransplantPost,
   blepharoplastyEyelidSurgeryPost,
