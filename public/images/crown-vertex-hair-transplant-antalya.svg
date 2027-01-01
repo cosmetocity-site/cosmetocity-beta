@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Crown and Vertex Hair Transplant Guide in Antalya Turkey with Dr. Kerem Soylu via CosmetoCity">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3B3C"/>
+      <stop offset="55%" stop-color="#115254"/>
+      <stop offset="100%" stop-color="#16696B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2BAE66"/>
+      <stop offset="100%" stop-color="#4FD18B"/>
+    </linearGradient>
+    <linearGradient id="cardGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+
+  <!-- Subtle clinical grid & ambient accents -->
+  <circle cx="1060" cy="110" r="240" fill="#2BAE66" opacity="0.12"/>
+  <circle cx="120" cy="540" r="210" fill="#4FD18B" opacity="0.08"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="126" x2="1200" y2="126"/>
+    <line x1="0" y1="252" x2="1200" y2="252"/>
+    <line x1="0" y1="378" x2="1200" y2="378"/>
+    <line x1="0" y1="504" x2="1200" y2="504"/>
+    <line x1="240" y1="0" x2="240" y2="630"/>
+    <line x1="480" y1="0" x2="480" y2="630"/>
+    <line x1="720" y1="0" x2="720" y2="630"/>
+    <line x1="960" y1="0" x2="960" y2="630"/>
+  </g>
+
+  <!-- Left Content Panel -->
+  <rect x="64" y="64" width="638" height="502" rx="32" fill="url(#cardGlow)" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- Pill badge -->
+  <rect x="104" y="106" width="490" height="40" rx="20" fill="url(#accentGrad)"/>
+  <text x="349" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#0B3B3C" letter-spacing="1.0">COSMETOCITY HAIR CENTER • DR. KEREM SOYLU</text>
+
+  <!-- Headline -->
+  <text x="104" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">Crown &amp; Vertex</text>
+  <text x="104" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800" fill="#7BF0B0">Hair Transplant Guide</text>
+
+  <text x="104" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="17.5" font-weight="500" fill="#DCEEEC">360° Spiral Whorl Mapping • Graft Counts • 12–18 Month Growth</text>
+
+  <!-- Three clinical metric cards -->
+  <g transform="translate(104, 364)">
+    <rect x="0" y="0" width="176" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="88" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#7BF0B0">€1.99k–€2.65k</text>
+    <text x="88" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">All-Inclusive</text>
+    <text x="88" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">55–75% vs UK/US/EU</text>
+
+    <rect x="192" y="0" width="176" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="280" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#7BF0B0">1,000–3,200</text>
+    <text x="280" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Vertex Grafts</text>
+    <text x="280" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">Donor-Safe Planning</text>
+
+    <rect x="384" y="0" width="176" height="122" rx="20" fill="#0B3B3C" stroke="#4FD18B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="472" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#7BF0B0">12–18 Mos</text>
+    <text x="472" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Full Maturity</text>
+    <text x="472" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#BBDAD6">3-Night Antalya Stay</text>
+  </g>
+
+  <text x="104" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#A6D5CF">cosmetocity.online • Comfort-In™ Anesthesia • 5★ Lara Recovery • 7 Languages</text>
+
+  <!-- Right Clinical Overview Card -->
+  <rect x="738" y="80" width="398" height="470" rx="32" fill="#F7F4EF" stroke="#D8E5E3" stroke-width="2"/>
+  <text x="937" y="122" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0B3B3C" letter-spacing="1">360° CROWN WHORL OVERVIEW</text>
+
+  <!-- Spiral Whorl Schematic -->
+  <g transform="translate(937, 206)">
+    <circle cx="0" cy="0" r="58" fill="#E6F4EE" stroke="#0B3B3C" stroke-width="2"/>
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#2BAE66" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <circle cx="0" cy="0" r="18" fill="none" stroke="#0B3B3C" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <circle cx="0" cy="0" r="4" fill="#0B3B3C"/>
+    <!-- Curved whorl direction arrows -->
+    <path d="M 0 -46 Q 28 -44 40 -22" fill="none" stroke="#0B3B3C" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 46 0 Q 44 28 22 40" fill="none" stroke="#2BAE66" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 0 46 Q -28 44 -40 22" fill="none" stroke="#0B3B3C" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M -46 0 Q -44 -28 -22 -40" fill="none" stroke="#2BAE66" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Center tag -->
+    <text x="0" y="76" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1F5947">Natural Radial Spiral • 35°–45° Exit Angle</text>
+  </g>
+
+  <!-- Card 1: Crown Graft Strategy -->
+  <rect x="768" y="302" width="338" height="104" rx="20" fill="#FFFFFF" stroke="#0B3B3C" stroke-width="2"/>
+  <circle cx="802" cy="336" r="13" fill="#E6F4EE"/>
+  <path d="M796 336 L801 341 L810 331" fill="none" stroke="#0B3B3C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="826" y="341" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0B3B3C">1-Session vs. Staged 2-Trip</text>
+  <text x="790" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#3B5556">• Mild/mod vertex: 1,000–2,500 grafts</text>
+  <text x="790" y="389" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#3B5556">• DHI Choi pen protects existing native hair</text>
+
+  <!-- Specialist Callout -->
+  <rect x="768" y="420" width="338" height="68" rx="18" fill="#E6F4EE" stroke="#2BAE66" stroke-width="1.5"/>
+  <text x="937" y="448" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0B3B3C">Dr. Kerem Soylu — Chief Specialist</text>
+  <text x="937" y="470" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1F5947">DHI Choi Pen • Sapphire FUE • Crown Design</text>
+
+  <rect x="768" y="502" width="338" height="28" rx="14" fill="#0B3B3C"/>
+  <text x="937" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7BF0B0">FREE WHORL &amp; GRAFT REVIEW • +90 552 602 2489</text>
+</svg>
