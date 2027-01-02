@@ -27,10 +27,12 @@ import { miniVsFullTummyTuckPost } from "./blog/miniVsFullTummyTuck";
 import { sinusLiftBoneGraftPost } from "./blog/sinusLiftBoneGraft";
 import { gynecomastiaSurgeryPost } from "./blog/gynecomastiaSurgery";
 import { crownVertexHairTransplantPost } from "./blog/crownVertexHairTransplant";
+import { roundVsTeardropBreastImplantsPost } from "./blog/roundVsTeardropBreastImplants";
 
 export * from "./blog/types";
 
 export const BLOG_POSTS: BlogPost[] = [
+  roundVsTeardropBreastImplantsPost,
   crownVertexHairTransplantPost,
   gynecomastiaSurgeryPost,
   sinusLiftBoneGraftPost,
